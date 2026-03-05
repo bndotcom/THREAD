@@ -1,0 +1,130 @@
+.bottom-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 16px;
+  border-top: 1px solid #efe5d8;
+  background-color: white;
+  position: sticky;
+  bottom: 0;
+  width: 100%;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.2s;
+  color: #a09387;
+  position: relative;
+}
+
+.nav-item:hover {
+  background-color: #faf7f2;
+  color: #e67e22;
+}
+
+.nav-icon {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.nav-label {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.add-container {
+  position: relative;
+}
+
+.add-button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(230, 126, 34, 0.3);
+  transition: all 0.2s;
+  margin-top: -24px;
+}
+
+.add-button:hover {
+  background-color: #d35400;
+  transform: scale(1.05);
+}
+
+.add-menu {
+  position: absolute;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  width: 180px;
+  padding: 8px;
+  z-index: 1000;
+  animation: slideUp 0.2s ease;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.add-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 14px;
+  color: #2c3e50;
+}
+
+.add-menu-item:hover {
+  background-color: #fff6e8;
+  color: #e67e22;
+}
+
+.add-icon {
+  font-size: 18px;
+  width: 24px;
+  color: #a09387;
+}
+
+.add-menu-item:hover .add-icon {
+  color: #e67e22;
+}
+
+/* Add to existing BottomNav.css */
+.nav-item.active {
+  color: #e67e22;
+}
+
+.nav-item.active .nav-icon {
+  transform: scale(1.1);
+}

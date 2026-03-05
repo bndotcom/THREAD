@@ -1,0 +1,322 @@
+.status-page {
+  height: 100%;
+  overflow-y: auto;
+  background-color: #faf7f2;
+  padding-bottom: 20px;
+}
+
+.status-page-header {
+  padding: 20px;
+  border-bottom: 1px solid #efe5d8;
+  background-color: white;
+}
+
+.status-page-header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.status-section {
+  margin: 20px 0;
+  background-color: white;
+  border-radius: 16px;
+  margin: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.status-section-title {
+  padding: 16px 20px 8px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #a09387;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* My Status Card */
+.my-status-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.my-status-card:hover {
+  background-color: #f8f4ef;
+}
+
+.my-status-avatar-container {
+  position: relative;
+  width: 60px;
+  height: 60px;
+}
+
+.status-avatar-large {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.status-add-button {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 22px;
+  height: 22px;
+  background-color: #e67e22;
+  border: 2px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.my-status-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.my-status-name {
+  font-weight: 600;
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+.my-status-text {
+  font-size: 14px;
+  color: #6b7a8a;
+}
+
+.my-status-time {
+  font-size: 12px;
+  color: #a09387;
+}
+
+/* Recent Status Items */
+.recent-status-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.recent-status-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  border-bottom: 1px solid #f0e9e0;
+}
+
+.recent-status-item:last-child {
+  border-bottom: none;
+}
+
+.recent-status-item:hover {
+  background-color: #f8f4ef;
+}
+
+.recent-status-item.unviewed {
+  background-color: #fff6e8;
+}
+
+.recent-status-avatar-container {
+  position: relative;
+  width: 50px;
+  height: 50px;
+}
+
+.recent-status-ring {
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #e67e22, #f1c40f);
+}
+
+.recent-status-ring.unviewed {
+  background: linear-gradient(45deg, #e67e22, #e67e22);
+}
+
+.status-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.recent-status-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.recent-status-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recent-status-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: #2c3e50;
+}
+
+.recent-status-time {
+  font-size: 11px;
+  color: #a09387;
+}
+
+.recent-status-text {
+  font-size: 13px;
+  color: #6b7a8a;
+}
+
+/* Viewed Status Items */
+.viewed-status-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.viewed-status-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  opacity: 0.7;
+}
+
+.viewed-status-item:hover {
+  opacity: 1;
+  background-color: #f8f4ef;
+}
+
+.viewed-status-avatar-container {
+  width: 40px;
+  height: 40px;
+}
+
+.viewed-status-avatar-container .status-avatar {
+  width: 40px;
+  height: 40px;
+  font-size: 16px;
+}
+
+.viewed-status-info {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.viewed-status-name {
+  font-weight: 500;
+  font-size: 14px;
+  color: #6b7a8a;
+}
+
+.viewed-status-time {
+  font-size: 11px;
+  color: #a09387;
+}
+
+/* Online indicator */
+.online-indicator {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid white;
+  background-color: #4cd964;
+  z-index: 2;
+}
+
+.online-indicator.online {
+  animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
+
+/* Dark theme */
+.theme-dark .status-page {
+  background-color: #1a1a1a;
+}
+
+.theme-dark .status-page-header {
+  background-color: #2d2d2d;
+  border-bottom-color: #404040;
+}
+
+.theme-dark .status-page-header h2 {
+  color: white;
+}
+
+.theme-dark .status-section {
+  background-color: #2d2d2d;
+}
+
+.theme-dark .my-status-name,
+.theme-dark .recent-status-name {
+  color: white;
+}
+
+.theme-dark .my-status-text,
+.theme-dark .recent-status-text {
+  color: #a09387;
+}
+
+/* Responsive */
+@media screen and (max-width: 480px) {
+  .status-section {
+    margin: 12px;
+  }
+  
+  .my-status-avatar-container {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .status-avatar-large {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+  
+  .recent-status-avatar-container {
+    width: 44px;
+    height: 44px;
+  }
+  
+  .status-avatar {
+    width: 38px;
+    height: 38px;
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,410 @@
+.backup-modal {
+  width: 90%;
+  max-width: 550px;
+  background-color: white;
+  border-radius: 24px;
+  overflow: hidden;
+  animation: slideUp 0.3s ease;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Reuse modal-header, modal-close, modal-tabs from LinkDevicesModal.css */
+/* Add these additional styles */
+
+.backup-status-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.status-icon {
+  font-size: 40px;
+  background-color: rgba(255,255,255,0.2);
+  width: 60px;
+  height: 60px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.status-info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.status-info p {
+  font-size: 13px;
+  opacity: 0.9;
+  margin: 2px 0;
+}
+
+.backup-now-button {
+  width: 100%;
+  padding: 16px;
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-bottom: 20px;
+}
+
+.backup-now-button:hover {
+  background-color: #d35400;
+}
+
+.backup-progress {
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  height: 8px;
+  background-color: #e0d6cc;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #e67e22;
+  transition: width 0.3s ease;
+}
+
+.backup-progress p {
+  font-size: 14px;
+  color: #6b7a8a;
+  text-align: center;
+}
+
+.backup-info {
+  padding: 16px;
+  background-color: #f8f4ef;
+  border-radius: 12px;
+}
+
+.backup-info h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 12px;
+}
+
+.backup-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px 0;
+}
+
+.backup-info li {
+  font-size: 13px;
+  color: #6b7a8a;
+  margin: 6px 0;
+}
+
+.backup-note {
+  font-size: 12px;
+  color: #e67e22;
+  padding-top: 8px;
+  border-top: 1px solid #e0d6cc;
+}
+
+/* Backup List */
+.backup-list {
+  margin-bottom: 20px;
+}
+
+.backup-list h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #a09387;
+  margin-bottom: 12px;
+}
+
+.backup-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background-color: white;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+  transition: transform 0.2s;
+}
+
+.backup-item:hover {
+  transform: translateX(4px);
+}
+
+.backup-item-info .backup-date {
+  font-weight: 600;
+  font-size: 14px;
+  color: #2c3e50;
+  margin-bottom: 4px;
+}
+
+.backup-item-info .backup-details {
+  font-size: 12px;
+  color: #a09387;
+}
+
+.restore-button {
+  padding: 8px 16px;
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.restore-button:hover {
+  background-color: #d35400;
+}
+
+.restore-warning {
+  padding: 12px;
+  background-color: #fee9e7;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #e74c3c;
+  text-align: center;
+}
+
+/* Backup Settings */
+.backup-settings {
+  padding: 8px 0;
+}
+
+.backup-location {
+  margin-top: 12px;
+}
+
+.location-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #e0d6cc;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.location-option:hover {
+  border-color: #e67e22;
+  background-color: #f8f4ef;
+}
+
+.location-option.selected {
+  border-color: #e67e22;
+  background-color: #fff6e8;
+}
+
+.location-icon {
+  font-size: 24px;
+}
+
+.location-info {
+  flex: 1;
+}
+
+.location-name {
+  display: block;
+  font-weight: 500;
+  font-size: 14px;
+  color: #2c3e50;
+  margin-bottom: 2px;
+}
+
+.location-details {
+  font-size: 12px;
+  color: #a09387;
+}
+
+.location-check {
+  color: #e67e22;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Dark theme support */
+.theme-dark .backup-modal {
+  background-color: #2d2d2d;
+}
+
+.theme-dark .backup-info {
+  background-color: #2d2d2d;
+}
+
+.theme-dark .backup-info h4 {
+  color: white;
+}
+
+.theme-dark .backup-info li {
+  color: #a09387;
+}
+
+.theme-dark .backup-item {
+  background-color: #2d2d2d;
+}
+
+.theme-dark .backup-item-info .backup-date {
+  color: white;
+}
+
+.theme-dark .location-option {
+  background-color: #2d2d2d;
+  border-color: #404040;
+}
+
+.theme-dark .location-name {
+  color: white;
+}
+
+.theme-dark .location-option.selected {
+  background-color: #3d3d3d;
+}
+
+/* Responsive */
+@media screen and (max-width: 480px) {
+  .backup-status-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .backup-item {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .restore-button {
+    width: 100%;
+  }
+  
+  .location-option {
+    flex-wrap: wrap;
+  }
+}
+
+/* ===== FIXED BUTTON STYLES FOR BACKUP MODAL ===== */
+
+/* Backup Tab Buttons */
+.backup-now-button {
+  width: 100%;
+  padding: 16px;
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin: 20px 0;
+  box-shadow: 0 4px 12px rgba(230, 126, 34, 0.2);
+}
+
+.backup-now-button:hover {
+  background-color: #d35400;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(230, 126, 34, 0.3);
+}
+
+.backup-now-button:active {
+  transform: translateY(0);
+}
+
+/* Restore Tab Buttons */
+.restore-button {
+  padding: 10px 20px;
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 80px;
+  box-shadow: 0 2px 8px rgba(230, 126, 34, 0.2);
+}
+
+.restore-button:hover {
+  background-color: #d35400;
+  transform: scale(1.05);
+}
+
+/* Settings Tab Buttons */
+.settings-save-button {
+  width: 100%;
+  padding: 14px;
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 20px;
+}
+
+.settings-save-button:hover {
+  background-color: #d35400;
+}
+
+/* Location Option Buttons */
+.location-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #e0d6cc;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background-color: white;
+}
+
+.location-option:hover {
+  border-color: #e67e22;
+  background-color: #f8f4ef;
+  transform: translateX(4px);
+}
+
+.location-option.selected {
+  border-color: #e67e22;
+  background-color: #fff6e8;
+  box-shadow: 0 2px 8px rgba(230, 126, 34, 0.1);
+}
+
+/* Dark theme support */
+.theme-dark .location-option {
+  background-color: #2d2d2d;
+  border-color: #404040;
+}
+
+.theme-dark .location-option:hover {
+  background-color: #3d3d3d;
+}
+
+.theme-dark .location-option.selected {
+  background-color: #3d3d3d;
+  border-color: #e67e22;
+}

@@ -1,0 +1,33 @@
+.chats-page {
+  height: 100%;
+  overflow-y: auto;
+  background-color: #faf7f2;
+  display: flex;
+  flex-direction: column;
+}
+
+.chats-page-header {
+  padding: 20px;
+  border-bottom: 1px solid #efe5d8;
+  background-color: white;
+}
+
+.chats-page-header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Dark theme */
+.theme-dark .chats-page {
+  background-color: #1a1a1a;
+}
+
+.theme-dark .chats-page-header {
+  background-color: #2d2d2d;
+  border-bottom-color: #404040;
+}
+
+.theme-dark .chats-page-header h2 {
+  color: white;
+}

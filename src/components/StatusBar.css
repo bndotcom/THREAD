@@ -1,0 +1,142 @@
+.status-bar {
+  padding: 16px 20px;
+  border-bottom: 1px solid #efe5d8;
+  background-color: white;
+  overflow-x: auto;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.status-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.my-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: 20px;
+  padding: 8px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  vertical-align: top;
+}
+
+.my-status:hover {
+  background-color: #faf7f2;
+}
+
+.status-avatar-container {
+  position: relative;
+  display: inline-block;
+}
+
+.status-indicator {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 14px;
+  height: 14px;
+  background-color: #e67e22;
+  border: 2px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  z-index: 2;
+}
+
+.status-label {
+  font-weight: 500;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+.status-list {
+  display: inline-flex;
+  gap: 16px;
+  vertical-align: top;
+}
+
+.status-item {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  min-width: 60px;
+}
+
+.status-avatar-ring {
+  padding: 2px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #e67e22, #f1c40f);
+  transition: all 0.2s;
+}
+
+.status-avatar-ring.unviewed {
+  background: linear-gradient(45deg, #e67e22, #e67e22);
+}
+
+.status-name {
+  font-size: 11px;
+  color: #6b7a8a;
+  white-space: nowrap;
+}
+
+/* Online indicator */
+.online-indicator {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid white;
+  background-color: #4cd964;
+  z-index: 2;
+}
+
+.online-indicator.online {
+  animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
+
+/* Dark theme */
+.theme-dark .status-bar {
+  background-color: #2d2d2d;
+  border-bottom-color: #404040;
+}
+
+.theme-dark .status-label {
+  color: white;
+}
+
+.theme-dark .status-name {
+  color: #a09387;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .status-bar {
+    padding: 12px 16px;
+  }
+  
+  .status-item {
+    min-width: 50px;
+  }
+  
+  .status-name {
+    font-size: 10px;
+  }
+}
